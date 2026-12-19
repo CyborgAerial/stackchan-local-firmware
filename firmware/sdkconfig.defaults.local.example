@@ -1,0 +1,7 @@
+# Copy to sdkconfig.defaults.local (git-ignored) and fill in your local server details.
+# Never commit sdkconfig.defaults.local or any private keys/tokens.
+
+CONFIG_OTA_URL="https://192.168.1.100:18775/xiaozhi/ota/REPLACE_WITH_DEVICE_CODE/"
+CONFIG_MBEDTLS_CUSTOM_CERTIFICATE_BUNDLE=y
+CONFIG_MBEDTLS_CUSTOM_CERTIFICATE_BUNDLE_PATH="certs/local-ca.pem"
+CONFIG_STACKCHAN_AI_AUDIO_TRIAL=y
